@@ -1,0 +1,13 @@
+apt install
+systemctl status 
+systemctl start nginx.service
+systemctl enable nginx.service
+ls
+pwd
+ps aux
+grep
+sed
+ping
+nestat
+tnulp
+
