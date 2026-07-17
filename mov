@@ -1,0 +1,4 @@
+apt install nginx
+systemctl status mysql
+systemctl enable tomcat
+systemctl isactive redis
