@@ -1,1 +1,9 @@
 inihniinstsall 
+top
+grep
+sed -i
+awk
+find
+bulid
+create
+
